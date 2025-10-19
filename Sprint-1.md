@@ -1,5 +1,5 @@
-## Sprint Planning
+# Sprint Planning
 
-## Sprint Review
+# Sprint Review
 
-## Sprint Retrospective
+# Sprint Retrospective

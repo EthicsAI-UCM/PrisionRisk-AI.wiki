@@ -1,4 +1,4 @@
-Sprint 0 - Sprint Planning
+# Sprint Planning
 
 ## Exposición y defensa
 - Definir los **_roles Norte-Sur-Este-Oeste_** para cada miembro del equipo.

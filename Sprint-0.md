@@ -26,6 +26,9 @@ Aún así, creemos que la planificación de tareas fue la correcta y no nos exce
 # Sprint Retrospective
 
 Aunque hemos acabado todas las tareas que nos habíamos propuesto como equipo, la metodología de trabajo no ha sido la mejor y es algo que debemos de mejorar para próximos Sprints.
+
 En primer lugar, no hemos usado Github ni la metodología Scrum, aunque era complicado por la reciente creación del repositorio a medio Sprint.
+
 En segundo lugar, hemos dejado la defensa propia y el pitch para el último día y no hemos tenido en cuenta que la contraparte del Grupo 2 nos iba a ocupar casi todo el tiempo disponible. Además, como algunos miembros del equipo estaban en León por motivo de unas olimpiadas, ha sido complicado la coordinación la primera mitad del Sprint. 
+
 En todo caso, creemos que estos problemas se deben mayoritariamente a que era el Sprint 0 y que no todo el equipo podía estar junto. Estamos convencidos de que vamos a mejorar la metodología Scrum con el paso de los Sprints (algo que es muy común y normal).

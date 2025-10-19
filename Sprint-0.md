@@ -1,3 +1,6 @@
+Desde el **1 de octubre de 2025** hasta el  **8 de octubre de 2025**
+-
+
 # Sprint Planning
 
 ## Metodología Scum

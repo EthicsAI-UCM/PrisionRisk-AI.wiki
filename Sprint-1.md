@@ -35,5 +35,8 @@ Desde el **9 de octubre de 2025** hasta el **22 de octubre de 2025**
   * **Retención y borrado**
 
 # Sprint Review
+Durante el Sprint 1 el equipo ha cumplido con los objetivos planteados en el sprint planning. Se ha explorado cómo el reglamento del AI Act y el GDPR pueden afectarnos y qué regulaciones debemos tener en cuenta. Además, se ha trabajado en el Mapa de Datos, incluyendo aspectos de minimización, retención y borrado conforme al RGPD. Por último, se han desarrollado los primeros mockups de la GUI y se ha definido la arquitectura del sistema PrisionRisk-AI. 
+
+En cuanto al debato, se han tratado temas que se quedaron pendiente, como la caja negra del modelo, la supervisión humana y los posibles sesgos o discriminación racial.
 
 # Sprint Retrospective
